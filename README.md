@@ -1,2 +1,0 @@
-"# DUSH_DATA_SEIBI" 
-README.mdに追記
